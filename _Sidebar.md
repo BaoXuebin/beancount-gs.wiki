@@ -9,7 +9,7 @@
 * [自定义账户][自定义账户]
 
 [前言]: https://github.com/BaoXuebin/beancount-gs/wiki/Home
-[版本日志]: https://github.com/BaoXuebin/beancount-gs/wiki/VersionLog
+[版本日志]: https://github.com/BaoXuebin/beancount-gs/wiki/版本日志
 [beancount介绍]: https://github.com/BaoXuebin/beancount-gs/wiki/beancount-介绍
 [安装]: https://github.com/BaoXuebin/beancount-gs/wiki/安装
 [初始化]: https://github.com/BaoXuebin/beancount-gs/wiki/初始化
